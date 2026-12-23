@@ -4,17 +4,11 @@ function toggleMenu() {
   menu.classList.toggle("open");
   icon.classList.toggle("open");
 }
-window.ityped.init(document.querySelector('.ityped'),{
-  strings: ['Muhammad Idris Assyafei','Software Enginer'],
-  loop: true
-  
-})
 
 const button = document.querySelector('.bt');
 
 const displayButton = () => {
   window.addEventListener('scroll', () => {
-    console.log(window.scrollY);
   
     if (window.scrollY > 100) {
       button.style.display = "block";
@@ -31,7 +25,6 @@ const scrollToTop = () => {
       left: 0,
       behavior: 'smooth'
     }); 
-    console.log(event);
   });
 };
 

@@ -13,6 +13,7 @@ body {
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 17vh;
 }
 
 p {
@@ -179,12 +180,17 @@ section {
 
 .section__pic-container {
   display: flex;
+  flex-shrink: 0;
   height: 400px;
   width: 400px;
   margin: auto 0;
 }
 .n{
   width: 100%;
+  aspect-ratio: 1;
+  align-self: center;
+  object-fit: cover;
+  object-position: 50% 45%;
   border-radius: 50%;
   box-shadow: -5px 4px 4px 4px black;
 
@@ -380,6 +386,7 @@ article .icon {
 }
 
 .project-img {
+  max-width: 100%;
   border-radius: 2rem;
   width: 300px; /* Ubah nilai lebar sesuai kebutuhan */
   height: 200px; /* Ubah nilai tinggi sesuai kebutuhan */
@@ -461,4 +468,29 @@ footer p {
   background-color: rgb(12, 12, 12);
   color: white;
   border: none;
+}
+
+#projects .about-containers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+#projects .main-project {
+  grid-column: 1 / -1;
+}
+
+.main-project p {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.main-project .project-note {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+}
+
+@media screen and (max-width: 800px) {
+  #projects .about-containers {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
